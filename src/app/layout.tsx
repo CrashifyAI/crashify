@@ -18,22 +18,42 @@ const geistMono = Geist_Mono({
 
 const orgSchema = {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
-    name: 'Crashify pty ltd',
-    url: 'https://crashify.com.au',
-    logo: 'https://crashify.com.au/logo.png',
+    '@type': 'ProfessionalService',
+    name: 'Crashify Pty Ltd',
+    description:
+        'Independent motor vehicle assessing for insurers, claims managers, fleet operators and assessing firms. Desktop assessments and onsite inspections, Australia-wide.',
+    url: 'https://www.crashify.com.au',
+    logo: 'https://www.crashify.com.au/logocrash.png',
+    image: 'https://www.crashify.com.au/logocrash.png',
     telephone: '+61 1300 655 106',
+    email: 'info@crashify.com.au',
     address: {
         '@type': 'PostalAddress',
-        streetAddress: '81-83 Cambell St',
+        streetAddress: 'Level 1, 63-73 Ann Street',
         addressLocality: 'Surry Hills',
         addressRegion: 'NSW',
         postalCode: '2010',
         addressCountry: 'AU',
     },
+    areaServed: { '@type': 'Country', name: 'Australia' },
+    openingHoursSpecification: [
+        {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+            opens: '07:00',
+            closes: '18:00',
+        },
+        {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: 'Saturday',
+            opens: '07:00',
+            closes: '15:00',
+        },
+    ],
     sameAs: [
-        'https://www.linkedin.com/company/crashify',
-        'https://www.facebook.com/crashify',
+        'https://www.linkedin.com/company/crashify/',
+        'https://x.com/crashifyau',
+        'https://www.youtube.com/@CrashifyPtyLtd',
     ],
 };
 
