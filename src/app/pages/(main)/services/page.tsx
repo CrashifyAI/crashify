@@ -311,7 +311,7 @@ export default function ServicesPage() {
         },
         {
             title: 'Heavy Vehicles, Caravans, Motorcycles and Machinery',
-            subtitle: 'Specialization',
+            subtitle: 'Vehicle Types',
             description:
                 "From passenger cars to heavy machinery, we assess the full range of vehicle types.",
             icon: (
