@@ -35,8 +35,8 @@ export default async function Page(){
                             </span>
                         </h2>
                         <p className="text-base sm:text-lg md:text-xl text-gray-400 font-medium leading-relaxed">
-                            Transforming the automotive industry with
-                            cutting-edge AI damage detection vision technology
+                            Articles on motor vehicle damage assessment, repair
+                            costs and claims.
                         </p>
                     </div>
                 </div>
