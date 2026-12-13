@@ -122,11 +122,11 @@ Tick each item when it is done.
 
 **Search (SEO)**
 
-- [ ] Give each page its own title and description (table below). Today five pages share the home page's.
-- [ ] Canonical address: the root layout sets every page's canonical to the home page. Each page should point to itself.
+- [x] Give each page its own title and description. Done in the site fixes pull request (#10): a small `layout.tsx` beside each client page. The Services title there is "Motor Assessing Services | Desktop and Onsite, Australia-wide | Crashify". Please check and merge.
+- [ ] Canonical address: the root layout sets every page's canonical to the home page. Each page should point to itself. Pull request #10 sets this for the seven main pages; the root layout still needs the home page only.
 - [ ] Use one site address everywhere. The live site answers on `www.crashify.com.au`; the sitemap, robots.txt, canonical and Open Graph settings use `crashify.com.au`.
 - [ ] Open Graph image: `/og-image.png` is referenced but is not in `public/`.
-- [ ] Blog page: add a main heading (h1). Every other page has one.
+- [x] Blog page main heading (h1). Done in pull request #10.
 - [ ] Compress the heavy images: `404.png` (7 MB), `chatbot.png` (1 MB), `UAC.jpg` (0.8 MB).
 - [ ] The site fixes pull request also corrects the business details (structured data) and adds `public/llms.txt`. No action beyond merging.
 - [ ] Google Search Console: add the TXT verification record for crashify.com.au in the Vercel DNS settings (Type TXT, Name @). Fady sends you the value directly. Tell Fady when it is added so he can click Verify, then he submits the sitemap after the site fixes are merged.
