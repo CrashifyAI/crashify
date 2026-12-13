@@ -21,8 +21,8 @@ export default function PrivacyPolicy() {
                         Privacy Policy
                     </h1>
                     <div className="text-red-100 mt-2 text-sm sm:text-base">
-                        <p>Effective Date: 18/12/2026</p>
-                        <p>Last Updated: 18/12/2026</p>
+                        <p>Effective Date: 12/12/2026</p>
+                        <p>Last Updated: 12/12/2026</p>
                     </div>
                 </div>
             </header>

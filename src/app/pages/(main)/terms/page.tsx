@@ -130,7 +130,7 @@ export default function TermsOfServicePage() {
                     <div className="relative bg-zinc-900 rounded-2xl shadow-2xl p-6 sm:p-8 border border-zinc-800">
                         <div className="mb-4">
                             <span className="inline-block px-3 py-1 bg-red-600 text-white text-xs font-semibold rounded-full mb-4">
-                                EFFECTIVE DATE: 18/12/2026
+                                EFFECTIVE DATE: 12/12/2026
                             </span>
                         </div>
                         <h2 className="text-xl sm:text-2xl font-bold text-white mb-4">
@@ -373,13 +373,13 @@ export default function TermsOfServicePage() {
                     <p className="text-gray-600 text-xs sm:text-sm">
                         Effective Date:{' '}
                         <span className="text-red-600 font-medium">
-                            18 December 2026
+                            12 December 2026
                         </span>
                     </p>
                     <p className="text-gray-600 text-xs sm:text-sm">
                         Last Updated:{' '}
                         <span className="text-red-600 font-medium">
-                            18 December 2026
+                            12 December 2026
                         </span>
                     </p>
                     <p className="text-gray-600 text-xs sm:text-sm mt-2">
