@@ -195,9 +195,9 @@ export default function CrashifyAbout() {
                                 <div className="w-12 h-12 bg-gradient-to-br from-red-400 to-red-500 rounded-2xl flex items-center justify-center transform group-hover:rotate-12 transition-transform duration-500">
                                     <Zap className="w-6 h-6" />
                                 </div>
-                                <h2 className="text-3xl font-bold">
-                                    Who We Are
-                                </h2>
+                                <h1 className="text-3xl font-bold">
+                                    About Crashify
+                                </h1>
                             </div>
 
                             <p className="text-lg text-slate-300 leading-relaxed mb-6">
