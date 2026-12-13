@@ -5,8 +5,9 @@ import { Article } from '@/server/types/article';
 export const revalidate = 3600; // Revalidate every hour
 
 export const metadata = {
-    title: 'Blog - Crashify AI Vehicle Assessments',
-    description: 'Articles from Crashify on motor vehicle damage assessment',
+    title: 'Blog | Crashify Motor Vehicle Assessing',
+    description: 'Articles from Crashify on motor vehicle damage assessment.',
+    alternates: { canonical: '/pages/blog' },
 };
 
 export default async function Page(){
@@ -28,12 +29,12 @@ export default async function Page(){
             <section className="border-b-2 sm:border-b-4 border-red-600 bg-gradient-to-br from-zinc-900 to-black py-12 sm:py-16 md:py-24">
                 <div className="max-w-7xl mx-auto px-5 sm:px-6">
                     <div className="max-w-3xl">
-                        <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-4 sm:mb-6 leading-tight">
+                        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-4 sm:mb-6 leading-tight">
                             Stories Worth
                             <span className="block text-red-600 mt-1 sm:mt-2">
                                 Reading
                             </span>
-                        </h2>
+                        </h1>
                         <p className="text-base sm:text-lg md:text-xl text-gray-400 font-medium leading-relaxed">
                             Articles on motor vehicle damage assessment, repair
                             costs and claims.
