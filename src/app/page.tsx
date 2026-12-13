@@ -6,15 +6,14 @@ import Footer from './components/Footer';
 import ChatBot from './components/ChatBot';
 
 export const metadata = {
-    title: 'Crashify — AI Vehicle Assessments | Book. Assess. Report in 48 Hours',
+    title: 'Crashify | Independent Motor Vehicle Assessing | Reports in 48 Hours',
     description:
-        'Fast AI-assisted vehicle damage assessments for insurers & fleets. Book online — get a full report within 48 hours. Serving Australia.',
+        'Independent motor vehicle assessments for insurers, claims managers and fleets. Desktop and onsite, Australia-wide. Reports within 48 hours, T&Cs apply.',
     openGraph: {
-        title: 'Crashify — AI Vehicle Assessments (48-hour reports)',
+        title: 'Crashify | Independent Motor Vehicle Assessing (48-hour reports)',
         description:
-            'Fast AI-assisted vehicle damage assessments for insurers & fleets. Book online — get a full report within 48 hours.',
-        url: 'https://crashify.com.au',
-        images: ['/og-image.jpg'],
+            'Independent motor vehicle assessments for insurers, claims managers and fleets. Desktop and onsite, Australia-wide. Reports within 48 hours, T&Cs apply.',
+        url: 'https://www.crashify.com.au',
     },
 };
 
