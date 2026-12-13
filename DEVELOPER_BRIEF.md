@@ -124,7 +124,9 @@ Tick each item when it is done.
 
 - [x] Give each page its own title and description. Done in the site fixes pull request (#10): a small `layout.tsx` beside each client page. The Services title there is "Motor Assessing Services | Desktop and Onsite, Australia-wide | Crashify". Please check and merge.
 - [ ] Canonical address: the root layout sets every page's canonical to the home page. Each page should point to itself. Pull request #10 sets this for the seven main pages; the root layout still needs the home page only.
-- [ ] Use one site address everywhere. The live site answers on `www.crashify.com.au`; the sitemap, robots.txt, canonical and Open Graph settings use `crashify.com.au`.
+- [ ] One site address: **please switch on a permanent (308/301) redirect from `crashify.com.au` to `www.crashify.com.au` in the Vercel domain settings, at the same time as you merge pull request #10.** Today both addresses serve the site and Google has split it between them. Pull request #10 already changes the code side (metadataBase, home canonical, Open Graph URL, sitemap and robots.txt) to `https://www.crashify.com.au`; the redirect is the other half.
+- [ ] Blog cards: remove the "Followers" label and number (for example 1543). It comes from the article source and means nothing on our site.
+- [ ] Please confirm no bot protection or firewall rule in Vercel is blocking search engine or AI crawlers (Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot). An outside audit tool was refused when it fetched the site, robots.txt and sitemap.
 - [ ] Open Graph image: `/og-image.png` is referenced but is not in `public/`.
 - [x] Blog page main heading (h1). Done in pull request #10.
 - [ ] Compress the heavy images: `404.png` (7 MB), `chatbot.png` (1 MB), `UAC.jpg` (0.8 MB).
