@@ -538,7 +538,7 @@ export default function ServicesPage() {
                         <p className="text-xl text-red-100 mb-8 max-w-2xl mx-auto">
                             Experience assessor-reviewed vehicle assessments,
                             with AI software that drafts damage descriptions
-                            and prepares photo-based estimates. Get in touch
+                            and prepares AI photo-based repair estimates. Get in touch
                             with our team today.
                         </p>
                         <Link
