@@ -77,7 +77,7 @@ export const metadata: Metadata = {
         title: 'Crashify | Independent Motor Vehicle Assessing (48-hour reports)',
         description:
             'Independent motor vehicle assessments for insurers, claims managers and fleets. Desktop and onsite, Australia-wide. Reports within 48 hours, T&Cs apply.',
-        url: 'https://crashify.com.au',
+        url: 'https://www.crashify.com.au',
         siteName: 'Crashify',
         images: [
             {
@@ -90,9 +90,9 @@ export const metadata: Metadata = {
         type: 'website',
     },
     robots: { index: true, follow: true },
-    metadataBase: new URL('https://crashify.com.au'),
+    metadataBase: new URL('https://www.crashify.com.au'),
     alternates: {
-        canonical: 'https://crashify.com.au',
+        canonical: 'https://www.crashify.com.au',
     },
 };
 

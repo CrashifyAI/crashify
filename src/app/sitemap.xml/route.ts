@@ -1,6 +1,6 @@
 // app/sitemap.xml/route.ts
 
-const BASE_URL = 'https://crashify.com.au';
+const BASE_URL = 'https://www.crashify.com.au';
 
 // Static core pages
 const staticPages = [
