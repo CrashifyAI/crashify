@@ -6,7 +6,7 @@ export const revalidate = 3600; // Revalidate every hour
 
 export const metadata = {
     title: 'Blog - Crashify AI Vehicle Assessments',
-    description: 'Latest articles about AI-powered vehicle damage assessment',
+    description: 'Articles from Crashify on motor vehicle damage assessment',
 };
 
 export default async function Page(){

@@ -9,7 +9,6 @@ export default function Footer() {
         { href: '/pages/blog', label: 'Blog' },
         { href: '/pages/about', label: 'About Us' },
         { href: '/pages/contact', label: 'Contact Us' },
-        { href: '/pages/careers', label: 'Careers' },
         { href: '/pages/admin', label: 'Login' },
     ];
 
@@ -96,23 +95,22 @@ export default function Footer() {
                             ))}
                         </div>
                     </div>
-                    {/* Newsletter */}
+                    {/* Get in touch */}
                     <div className="space-y-4 sm:space-y-6">
                         <h3 className="font-bold text-lg sm:text-xl mb-4 sm:mb-6 text-white">
-                            Newsletter
+                            Talk to Us
                         </h3>
                         <p className="text-gray-400 text-sm sm:text-base leading-relaxed mb-4 sm:mb-6">
-                            Join our newsletter and stay up to date
+                            Questions about an assessment? Our team replies
+                            within one business day.
                         </p>
                         <div className="flex flex-col space-y-3">
-                            <input
-                                type="email"
-                                placeholder="Your email"
-                                className="px-4 py-3 bg-gray-800/50 text-white rounded-lg border border-gray-700/50 focus:outline-none focus:border-red-500 focus:ring-2 focus:ring-red-500/20 text-sm sm:text-base transition-all duration-300"
-                            />
-                            <button className="px-4 py-3 bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white rounded-lg font-semibold text-sm sm:text-base transition-all duration-300 shadow-lg hover:shadow-red-500/20">
+                            <Link
+                                href="/pages/contact"
+                                className="px-4 py-3 text-center bg-gradient-to-r from-red-600 to-red-700 hover:from-red-700 hover:to-red-800 text-white rounded-lg font-semibold text-sm sm:text-base transition-all duration-300 shadow-lg hover:shadow-red-500/20"
+                            >
                                 Get in Touch
-                            </button>
+                            </Link>
                         </div>
                     </div>
 
