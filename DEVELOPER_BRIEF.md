@@ -46,7 +46,7 @@ No banner for now (Fady, 11 December 2026). The public pages set no cookies and 
 
 ### 4. Booking form
 
-A new page, opened by the existing "Take a Spin" button. Page heading: "Request an assessment".
+Reuse the existing page at `/pages/request-assessment` (same address and layout), opened by the existing "Take a Spin" and "Book Assessment" buttons. Page heading: "Request an assessment". Replace its fields with the table below, and replace what happens on submit: no database, no photo upload, no pricing promise. Take the current version offline until the new one is ready.
 
 | Field | Required |
 | --- | --- |
@@ -100,6 +100,43 @@ The complaints text is now a section at the bottom of the contact page, in the w
 | A Dynamic Duo in Motor Insurance Damage Assessment | https://www.linkedin.com/pulse/dynamic-duo-motor-insurance-damage-assessment-crashify-suhzc |
 | The Near-Future Integration of Image Recognition and Automated Quote Generation | https://www.linkedin.com/pulse/near-future-integration-image-recognition-automated-quote-generation-mrpvc |
 | The Rush for AI in Auto Damage Assessment | https://www.linkedin.com/pulse/rush-ai-auto-damage-assessment-fady-s-tadros-pxdmc |
+
+## Fix list, 13 December 2026
+
+Tick each item when it is done.
+
+**First**
+
+- [ ] Security items: sent to you directly by Fady. Please do these first.
+- [ ] Upgrade Next.js and React to the latest patched releases. Close the old automated pull request #1 afterwards.
+- [ ] Remove the two scheduled jobs in `vercel.json` (email process, overdue check). The old email processor is retired.
+- [ ] Take the unused prototype pages offline: request-assessment (until rebuilt as the booking form, task 4), complaint, complaint/track, claims, payment, legal, cicop. Keep the code; the Hub may move here later.
+
+**Next**
+
+- [ ] Merge the open wording pull requests from CrashifyAI: chatbot fix, rename and dates, and site fixes (footer button, sitemap, title, tab icon).
+- [ ] Move the contact form from Brevo to Microsoft 365 (task 5a). The Privacy Policy is already live and assumes this.
+- [ ] Chatbot: check the Vercel logs for "Failed to get AI response" (13 December 2026, about 9:26 pm Sydney time).
+- [ ] Chatbot: on phones the chat window runs off the right edge (send button and visitor messages are cut off), and lists show without bullet points.
+- [ ] Chatbot: send the conversation history with each message (part of task 2).
+
+**Search (SEO)**
+
+- [ ] Give each page its own title and description (table below). Today five pages share the home page's.
+- [ ] Canonical address: the root layout sets every page's canonical to the home page. Each page should point to itself.
+- [ ] Use one site address everywhere. The live site answers on `www.crashify.com.au`; the sitemap, robots.txt, canonical and Open Graph settings use `crashify.com.au`.
+- [ ] Open Graph image: `/og-image.png` is referenced but is not in `public/`.
+- [ ] Fady is verifying the domain in Google Search Console and will submit the sitemap after the site fixes are merged.
+
+| Page | Title | Description |
+| --- | --- | --- |
+| Services | Motor Vehicle Assessment Services \| Crashify | Desktop assessments, onsite inspections, total loss, third party fair and reasonable, rectification and post-repair inspections. Australia-wide. |
+| About | About Crashify \| Independent Motor Vehicle Assessors | Crashify Pty Ltd is an independent motor vehicle assessing business working for insurers, claims managers, fleet operators and assessing firms. |
+| Contact | Contact Crashify \| Book a Motor Vehicle Assessment | Call 1300 655 106 or email info@crashify.com.au. We reply to enquiries within one business day. |
+| Blog | Blog \| Crashify Motor Vehicle Assessing | Articles from Crashify on motor vehicle damage assessment. |
+| Terms | Terms and Conditions \| Crashify | Terms and conditions for Crashify's motor vehicle assessing services. |
+| Privacy | Privacy Policy \| Crashify | How Crashify collects, uses and protects personal information. |
+| Cookies | Cookie Policy \| Crashify | The cookies used on www.crashify.com.au. |
 
 ## What stays untouched
 
