@@ -94,6 +94,12 @@ export const metadata: Metadata = {
     alternates: {
         canonical: 'https://www.crashify.com.au',
     },
+    // Site ownership checks for Google Search Console and Bing Webmaster
+    // Tools. Not visible on the page.
+    verification: {
+        google: 'yvNPF-gir5dZ2S2edsvsFL-neI0_V1RbwlsoLS91MXQ',
+        other: { 'msvalidate.01': 'CA9C83FA837D0AAAEBDD416344018302' },
+    },
 };
 
 export default function RootLayout({
