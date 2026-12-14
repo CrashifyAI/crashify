@@ -127,7 +127,7 @@ Tick each item when it is done.
 - [ ] One site address: **please switch on a permanent (308/301) redirect from `crashify.com.au` to `www.crashify.com.au` in the Vercel domain settings, at the same time as you merge pull request #10.** Today both addresses serve the site and Google has split it between them. Pull request #10 already changes the code side (metadataBase, home canonical, Open Graph URL, sitemap and robots.txt) to `https://www.crashify.com.au`; the redirect is the other half.
 - [ ] Blog cards: remove the "Followers" label and number (for example 1543). It comes from the article source and means nothing on our site.
 - [ ] Please confirm no bot protection or firewall rule in Vercel is blocking search engine or AI crawlers (Googlebot, Bingbot, GPTBot, ClaudeBot, PerplexityBot). An outside audit tool was refused when it fetched the site, robots.txt and sitemap.
-- [ ] Open Graph image: `/og-image.png` is referenced but is not in `public/`.
+- [x] Open Graph (share) image: done in pull request #10. `src/app/opengraph-image.png` and `twitter-image.png` (Crashify logo on black, 1200x630); the old `/og-image.png` reference is removed. Page language is now `en-AU`.
 - [x] Blog page main heading (h1). Done in pull request #10.
 - [ ] Compress the heavy images: `404.png` (7 MB), `chatbot.png` (1 MB), `UAC.jpg` (0.8 MB).
 - [ ] The site fixes pull request also corrects the business details (structured data) and adds `public/llms.txt`. No action beyond merging.
