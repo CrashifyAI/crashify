@@ -86,7 +86,7 @@ export const metadata: Metadata = {
                 height: 630,
             },
         ],
-        locale: 'en_US',
+        locale: 'en_AU',
         type: 'website',
     },
     robots: { index: true, follow: true },
@@ -108,7 +108,7 @@ export default function RootLayout({
     children: React.ReactNode;
 }>) {
     return (
-        <html lang="en">
+        <html lang="en-AU">
             <head>
                 <Script
                     id="ld-org"
