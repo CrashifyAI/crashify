@@ -1,0 +1,258 @@
+{
+  "title": "The EV Repair Premium: Who Pays for the Arms Race?",
+  "slug": "the-ev-repair-premium",
+  "publicationDate": "2026-09-01T00:00:00.000Z",
+  "author": {
+    "name": "Fady Tadros",
+    "followers": 0
+  },
+  "category": "Assessor Column",
+  "firstPublished": {
+    "publication": "Paint & Panel",
+    "issue": "September/October 2026",
+    "url": "https://online.flipbuilder.com/YaffaMedia/kodu/#p=18"
+  },
+  "authorBio": "Fady Tadros is Director and Motor Vehicle Assessor at Crashify Pty Ltd and an ANZIIF 2026 Finalist, Professional Services Firm.",
+  "tags": [
+    "Electric vehicles",
+    "Repair costs",
+    "Motor assessing"
+  ],
+  "article": [
+    {
+      "type": "section",
+      "heading": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Every week an EV estimate lands on my desk with a labour rate loading, a dealer calibration sublet at a price nobody can benchmark, and a shop on the other end that has spent serious money becoming EV capable and needs to recover it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Someone has to decide what is fair. That is the assessor's job, and right now the industry is making that decision claim by claim, with no agreed framework, while the cost of being allowed to repair an electric vehicle keeps climbing."
+        },
+        {
+          "type": "paragraph",
+          "text": "This piece is about where that cost actually comes from, which parts of it are legitimate, and what a defensible EV claim should look like from both sides of the estimate."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The compliance floor keeps rising",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Start with the part nobody can argue with. The requirements for working on high voltage vehicles are no longer loose guidance. They are standards, and in the largest state they are now enforceable law."
+        },
+        {
+          "type": "paragraph",
+          "text": "AS 5732:2022, Electric Vehicle Operations, Maintenance and Repair, is the Australian Standard governing how a workshop handles an EV, and WorkSafe Victoria's published guidance leans directly on it. Before a business moves a hybrid or electric vehicle into the workplace, it must have the equipment and processes to control the risk, and the list is longer than most operators expect. Damaged vehicles parked at least fifteen metres from other vehicles and buildings, kept cool and out of direct sun. Smoke detection and fire suppression in the workshop. Insulated tools, lockout equipment, battery removal lift tables, rescue equipment and signage. Powder and CO2 extinguishers specified against part 6.5 of the standard. And the detail that catches shops out: the EV fire blankets and lithium battery extinguishers many bought for peace of mind should not be readily available to staff at all unless those staff have the training and breathing apparatus to use them safely. [Refs 1, 2]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Then, on 1 July this year, New South Wales made every approved Code of Practice legally enforceable under a new section 26A of its WHS Act, including the Code for Managing Electrical Risks in the Workplace. Queensland has had comparable provisions since 2018, and the other states are under pressure to follow. Where it applies, de-energising a traction system, isolating it, and proving it dead before work starts moves from best practice to enforceable standard. The test methodology traces back to AS/NZS 4836, the same standard electricians work under. [Refs 3, 4]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sitting on top of that is the training layer. WorkSafe points to a Certificate III in Automotive Electric Vehicle Technology, or at minimum the short course units AURETH101 for depowering and reinitialising battery electric vehicles and AURETH102 for inspection and maintenance. None of this is free, none of it is optional, and the platforms themselves are raising the stakes as 400 volt systems give way to 800 volts across the renewing fleet. [Refs 5, 6]"
+        },
+        {
+          "type": "image",
+          "src": "/blog/the-ev-repair-premium/figure-1-ev-workshop-compliance-stack.png",
+          "alt": "Figure 1, The EV workshop compliance stack: four layers from AS 5732:2022 at the base, the WHS Code of Practice enforceable in NSW from 1 July 2026, training competencies (AURETH101, I-CAR Australia high voltage pathway) and OEM certification at the top. Each layer adds cost.",
+          "caption": "Figure 1: The EV workshop compliance stack."
+        },
+        {
+          "type": "paragraph",
+          "text": "So when a shop tells me it has invested heavily to do this work safely and legally, I believe it. The investment is real, the obligation is real, and a shop that has done it properly deserves to recover it. The question is how."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The rate question nobody wants to answer",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Here is the pattern I see on estimates. An EV arrives with panel damage. The quote arrives with a labour rate twenty, forty, sometimes eighty dollars an hour above the shop's conventional rate. Applied to every hour on the job."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ask why and the answer is always the same: it is an EV."
+        },
+        {
+          "type": "paragraph",
+          "text": "But is it EV work? A bumper reskin on a Model 3 where the high voltage system is never touched, never isolated, never reinitialised, is conventional repair work on an aluminium intensive vehicle. The panel does not know what powers the car."
+        },
+        {
+          "type": "paragraph",
+          "text": "The de-power is real work. The isolation, the prove dead test, the lockout, the reinitialisation and the post repair scan are real operations with real time attached, performed by someone whose training cost real money. They belong on the estimate as what they are: itemised operations with hours against them."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is the distinction I keep coming back to as an assessor. Pay for what was done, documented, not for what the car is. A blanket loading on every hour treats the badge as billable. Itemised high voltage operations treat the work as billable. One of those survives an audit. The other one is why EV claims costs are drifting upward faster than the work justifies, and why insurers are starting to push back in ways that will eventually hurt the shops doing it properly."
+        },
+        {
+          "type": "paragraph",
+          "text": "The shops with a genuine recovery case should be the loudest voices asking for an agreed schedule of EV specific operations. It protects them. When the isolation event is a line item with hours, nobody can knock it out. When it is buried in a rate loading, everybody tries."
+        },
+        {
+          "type": "image",
+          "src": "/blog/the-ev-repair-premium/figure-2-where-the-ev-repair-dollar-goes.png",
+          "alt": "Figure 2, Where the EV repair dollar goes: indicative cost bars comparing an ICE claim (panel labour, refinish, parts) with an EV claim that adds high-voltage isolation, pre and post scans, dealer calibration sublet and rate loading.",
+          "caption": "Figure 2: Where the EV repair dollar goes."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The funnel",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The second driver of EV claim cost is structural, and it has nothing to do with voltage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Tesla publishes the operating standards for its Approved Body Shop program. It is worth reading, because it shows how far manufacturer certification now reaches. Facility audits. Mandated equipment down to the downdraft bake booth. Fenced parking. Damaged vehicles stored out of sight of customers. Certification renewed on a two year cycle. In exchange, the approved shop gets access to Tesla's repair procedures and restricted parts. [Ref 7]"
+        },
+        {
+          "type": "paragraph",
+          "text": "BMW and Mercedes-Benz run certified collision networks built on the same architecture. Certified repairers get the procedures, the training and the parts pathway. Everyone else gets a locked door, and behind that locked door sits the piece that matters most on a modern claim: calibration. [Ref 8]"
+        },
+        {
+          "type": "paragraph",
+          "text": "When the ADAS calibration, the coding, or the battery system sign off can only be performed by the dealer or a certified facility, the sublet price is whatever that facility quotes. There is no market. There is no second quote. The assessor reviewing that sublet has nothing to benchmark it against, because the manufacturer has designed the situation so that no benchmark can exist."
+        },
+        {
+          "type": "paragraph",
+          "text": "I want to be precise about what I am saying and not saying. Manufacturer repair procedures exist for good reasons. Structural geometry on these vehicles carries the crash energy management and the sensor alignment that the safety systems depend on. A calibration performed wrong is worse than no calibration, because it fails silently. The procedures are not the problem."
+        },
+        {
+          "type": "paragraph",
+          "text": "The problem is that procedure access and calibration capability have become a commercial funnel, and the cost of that funnel lands on the claim. The repairer is squeezed from both ends: invest six figures to join the network, or watch the calibration margin walk to the dealer on every job while still carrying responsibility for the repair around it. The insurer pays a sublet that cannot be tested. Eventually the premium pays for all of it."
+        },
+        {
+          "type": "image",
+          "src": "/blog/the-ev-repair-premium/figure-3-the-certification-funnel.png",
+          "alt": "Figure 3, The certification funnel: certified brands route cost through gated networks and dealer calibration sublets; challenger brands route cost through missing procedures and parts lead times. Both land on the claim.",
+          "caption": "Figure 3: The certification funnel."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The other problem: the brands with no funnel at all",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Everything above describes the established players. The volume, though, is going somewhere else entirely, and it presents the opposite problem."
+        },
+        {
+          "type": "paragraph",
+          "text": "BYD arrived in Australia in 2022 with one model. It finished 2025 in eighth place overall with 52,415 sales, up more than 150 per cent on the year before, passed 100,000 cumulative Australian sales in under three and a half years, and is on track for around 70,000 sales in 2026 with management openly targeting a top three position. It is now the best selling EV brand in the country. Its dealer and service network is expanding rapidly to keep pace. MG, GWM, Chery, Zeekr, XPeng and Deepal are running the same play at different speeds. Chinese brands have gone from a rounding error to a significant share of the market in five years, and a growing part of that fleet is electric or plug in hybrid. [Refs 9, 10]"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every one of those vehicles will eventually meet a gutter, a kangaroo or another car. And when it lands in a repair shop, the problem is not a locked certification door. It is that in many cases there is no door at all."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where Tesla gates its repair procedures behind an approved network, several of the newer arrivals have limited published body repair procedures for the Australian market, no certified collision network, parts supply chains still being built, and dealer networks that are candidly still working through service capacity for the cars they have already sold. BYD's own leadership has acknowledged parts availability and service wait times as a challenge it is working to fix. That honesty is welcome. It does not repair a quarter panel. [Ref 9]"
+        },
+        {
+          "type": "paragraph",
+          "text": "From the assessing chair, this is the harder file. On a certified network claim I can at least point to the manufacturer procedure, even if I cannot benchmark the dealer's calibration invoice. On a challenger brand claim there may be no procedure to point to. The repairer is asked to fix a high voltage vehicle to manufacturer standard when the manufacturer has not yet told anyone in this country what that standard is. Parts lead times stretch cycle times, storage costs accumulate while everyone waits, and repair versus total loss economics tip on logistics rather than damage."
+        },
+        {
+          "type": "paragraph",
+          "text": "The result shows up in claims data as the same thing either way: cost. One path inflates through a monopoly funnel. The other inflates through a vacuum. The certified brands charge you for the answer. The challenger brands charge you for not having one."
+        },
+        {
+          "type": "paragraph",
+          "text": "For repairers, the practical message is documentation again, from a different angle. On a challenger brand repair, the file that records what procedure was requested, what the manufacturer or distributor provided, what parts were ordered and when, and how the repair method was determined in the absence of published guidance, is the file that gets paid without a fight. The assessor cannot hold a shop to a standard that does not exist. The assessor can absolutely ask what the shop did instead, and the shops that can answer are the ones I authorise fastest."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What fair and reasonable looks like now",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "None of this is going backwards. The compliance stack will grow, the certified networks will grow, and the fleet coming through the door is only getting more software dependent. So the practical question is what a defensible EV claim looks like today, from the assessing chair."
+        },
+        {
+          "type": "paragraph",
+          "text": "Four things, and none of them are radical."
+        },
+        {
+          "type": "paragraph",
+          "text": "Itemised high voltage operations. De-power, isolation, prove dead, reinitialisation, each with hours against it, claimed when performed. Not a rate loading for the badge on the bonnet."
+        },
+        {
+          "type": "paragraph",
+          "text": "Calibration evidence as a payment condition. Pre repair and post repair scan reports, and the calibration certificate or report from whoever performed it. If a safety system was disturbed, the file shows it was restored. This protects the repairer as much as the insurer, because when the question comes two years later, and on these vehicles it will, the shop with the calibration report on file wins the argument in one email."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sublets at invoice. Dealer calibration and coding recovered at documented cost, with the invoice in the file. If the industry wants that number to come down, the answer is more calibration capability in the independent sector, not thinner documentation."
+        },
+        {
+          "type": "paragraph",
+          "text": "And an honest industry conversation about an agreed schedule of EV operations. The shops that invested properly deserve recovery that stands up to scrutiny. The insurers funding the claims deserve costs they can test. Both of those interests point at the same solution: make the work visible."
+        },
+        {
+          "type": "paragraph",
+          "text": "The EV transition was always going to cost the repair industry money. The mistake would be letting that cost hide inside rates and sublets nobody can examine, because hidden costs get challenged, and the shops that did everything right will be the ones defending numbers they can actually justify while the drift gets priced against the whole sector."
+        },
+        {
+          "type": "paragraph",
+          "text": "The work is real. Put it on the estimate where everyone can see it."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "References",
+      "content": [
+        {
+          "type": "references",
+          "references": [
+            {
+              "text": "AS 5732:2022 Electric Vehicle Operations, Maintenance and Repair, Standards Australia"
+            },
+            {
+              "text": "WorkSafe Victoria, Working on Hybrid and Electric Vehicles Safely, worksafe.vic.gov.au (reviewed December 2025)"
+            },
+            {
+              "text": "Industrial Relations and Other Legislation Amendment (Workplace Protections) Act 2025 (NSW), inserting s26A into the Work Health and Safety Act 2011 (NSW), making approved Codes of Practice enforceable from 1 July 2026; Code of Practice: Managing Electrical Risks in the Workplace, Safe Work Australia"
+            },
+            {
+              "text": "AS/NZS 4836 Safe Working on or Near Low Voltage and High Voltage Electrical Installations and Equipment"
+            },
+            {
+              "text": "AURETH101 Depower and Reinitialise Battery Electric Vehicles, and AUR32721 Certificate III in Automotive Electric Vehicle Technology, training.gov.au national register"
+            },
+            {
+              "text": "I-CAR Australia high voltage training pathway; Tesla Approved Collision Center training requirements"
+            },
+            {
+              "text": "Tesla Body Repair Program Operating Standards, service.tesla.com"
+            },
+            {
+              "text": "BMW Group and Mercedes-Benz certified collision repair program criteria, manufacturer published"
+            },
+            {
+              "text": "FCAI VFACTS new vehicle sales data 2025 full year and 2026 year to date; BYD Australia results reported by CarExpert, 2026; comments attributed to BYD Australia COO Stephen Collins"
+            },
+            {
+              "text": "Federal Chamber of Automotive Industries and Electric Vehicle Council EV sales data, first half 2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

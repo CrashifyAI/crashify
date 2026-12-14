@@ -26,11 +26,48 @@ export interface CallToActionContent {
     url: string;
 }
 
+/**
+ * Content block for a highlighted quote.
+ */
+export interface QuoteContent {
+    type: 'quote';
+    text: string;
+}
+
+/**
+ * Content block for a figure or image, stored under /public/blog.
+ */
+export interface ImageContent {
+    type: 'image';
+    src: string;
+    alt: string;
+    caption?: string;
+}
+
+/**
+ * One source in a references list. The url is optional.
+ */
+export interface ReferenceItem {
+    text: string;
+    url?: string;
+}
+
+/**
+ * Content block for a list of sources, shown with links.
+ */
+export interface ReferencesContent {
+    type: 'references';
+    references: ReferenceItem[];
+}
+
 // A union type representing any possible content block
 export type ArticleContentBlock =
     | ParagraphContent
     | ListContent
-    | CallToActionContent;
+    | CallToActionContent
+    | QuoteContent
+    | ImageContent
+    | ReferencesContent;
 
 /**
  * A section of the article, which can contain multiple content blocks.
@@ -61,4 +98,18 @@ export interface Article {
     slug: string;
     article: ArticleSection[];
     tags?: string[]; // Optional tags field
+    summary?: string; // Short standfirst, also used as the page description
+    category?: string; // Label shown above the title
+    authorBio?: string;
+    featuredImage?: { src: string; alt: string };
+    firstPublished?: FirstPublished; // Where the article first appeared
+}
+
+/**
+ * Where an article was first published, for example a magazine issue.
+ */
+export interface FirstPublished {
+    publication: string;
+    issue: string;
+    url?: string;
 }

@@ -10,6 +10,12 @@ export interface IArticle extends Document<unknown, Article> {
     publicationDate: Date;
     author: ArticleAuthor;
     article: ArticleSection[];
+    tags?: string[];
+    summary?: string;
+    category?: string;
+    authorBio?: string;
+    featuredImage?: { src: string; alt: string };
+    firstPublished?: { publication: string; issue: string; url?: string };
 }
 
 // --- Schemas ---
@@ -30,12 +36,28 @@ const ArticleContentBlockSchema = new Schema(
         type: {
             type: String,
             required: true,
-            enum: ['paragraph', 'list', 'callToAction'],
+            enum: [
+                'paragraph',
+                'list',
+                'callToAction',
+                'quote',
+                'image',
+                'references',
+            ],
         },
         text: { type: String },
         ordered: { type: Boolean },
         items: [{ type: String }],
         url: { type: String },
+        src: { type: String },
+        alt: { type: String },
+        caption: { type: String },
+        references: [
+            new Schema(
+                { text: { type: String, required: true }, url: { type: String } },
+                { _id: false }
+            ),
+        ],
     },
     { _id: false, minimize: false }
 );
@@ -59,6 +81,22 @@ const ArticleSchema = new Schema<IArticle>(
         publicationDate: { type: Schema.Types.Date, required: true, index: true },
         author: { type: ArticleAuthorSchema, required: true },
         article: [ArticleSectionSchema],
+        tags: [{ type: String }],
+        summary: { type: String },
+        category: { type: String },
+        authorBio: { type: String },
+        featuredImage: new Schema(
+            { src: { type: String }, alt: { type: String } },
+            { _id: false }
+        ),
+        firstPublished: new Schema(
+            {
+                publication: { type: String },
+                issue: { type: String },
+                url: { type: String },
+            },
+            { _id: false }
+        ),
     },
     {
         timestamps: true, // Adds createdAt and updatedAt timestamps

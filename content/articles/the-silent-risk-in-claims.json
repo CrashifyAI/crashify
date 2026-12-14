@@ -1,0 +1,256 @@
+{
+  "title": "The Silent Risk in Claims: When Process Replaces Principle",
+  "slug": "the-silent-risk-in-claims",
+  "publicationDate": "2026-05-01T00:00:00.000Z",
+  "author": {
+    "name": "Fady Tadros",
+    "followers": 0
+  },
+  "category": "Assessor Column",
+  "summary": "We've built a generation of claims handlers who can navigate a script but can't navigate a principle. And now we're handing them AI. What could go wrong.",
+  "firstPublished": {
+    "publication": "Paint & Panel",
+    "issue": "May/June 2026",
+    "url": "https://online.flipbuilder.com/YaffaMedia/qglj/#p=14"
+  },
+  "authorBio": "Fady Tadros is Director and Motor Vehicle Assessor at Crashify Pty Ltd.",
+  "tags": [
+    "Claims handling",
+    "AI",
+    "ANZIIF"
+  ],
+  "article": [
+    {
+      "type": "section",
+      "heading": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "After years inside claims environments — reviewing decisions, sitting in dispute meetings, watching escalations unfold in real time — one pattern has become impossible to ignore. The frontline of our industry has changed. The knowledge base behind it hasn't."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "THE SHIFT WE'VE ALL SEEN BUT RARELY SAY OUT LOUD",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Claims teams today look nothing like they did a decade ago. The workforce has shifted heavily toward service-oriented hiring: retail, hospitality, call centres, customer service. And to be fair, that shift brought real strengths — empathy, communication, and a calmer first-touch experience for customers who are already stressed."
+        },
+        {
+          "type": "paragraph",
+          "text": "But it also created a structural weakness we've been too polite to name."
+        },
+        {
+          "type": "paragraph",
+          "text": "A widening gap between the decisions being made and the insurance principles those decisions are supposed to rest on."
+        },
+        {
+          "type": "paragraph",
+          "text": "I've been in meetings where indemnity, proximate cause, or policy intent never entered the conversation. Not because people don't care. Not because they're not capable. Because nobody taught them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Onboarding shrank. Training compressed. Technical depth evaporated. And when you remove the foundation, people cling to the only thing left in the drawer:"
+        },
+        {
+          "type": "quote",
+          "text": "The PDS becomes the bible — not because it's the right tool, but because it's the only tool they have."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "AND THEN WE ADDED AI TO A KNOWLEDGE GAP",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Here's where the risk becomes systemic."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI is now being deployed into claims environments where:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "the principles behind the product aren't understood",
+            "decisions are already inconsistent",
+            "technical judgement is thin",
+            "the knowledge gap hasn't been addressed"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "AI doesn't fix that gap. It conceals it. Then accelerates it."
+        },
+        {
+          "type": "paragraph",
+          "text": "A handler with no technical grounding receives an AI output. They accept it — not because it's correct, but because they have no framework to question it. The inconsistency that once moved slowly now moves at scale, wrapped in the false confidence of automation."
+        },
+        {
+          "type": "quote",
+          "text": "You cannot automate judgement when the human layer beneath it was never trained in the principles that guide that judgement."
+        },
+        {
+          "type": "paragraph",
+          "text": "Technology built on a cracked foundation doesn't stabilise the crack. It hides it until it fails."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "THE SAME CLAIM. THREE OUTCOMES. ONE PROBLEM.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "A motor claim arrives. Causation unclear. Facts ambiguous."
+        },
+        {
+          "type": "paragraph",
+          "text": "Handler One — technically trained."
+        },
+        {
+          "type": "paragraph",
+          "text": "Walks through proximate cause. Considers policy intent. Applies indemnity. Outcome: correct and defensible."
+        },
+        {
+          "type": "paragraph",
+          "text": "Handler Two — script-driven."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hits ambiguity. Flowchart doesn't fit. Defaults to decline. Outcome: AFCA."
+        },
+        {
+          "type": "paragraph",
+          "text": "Handler Three — AI-assisted, limited grounding."
+        },
+        {
+          "type": "paragraph",
+          "text": "AI produces an output. Handler can't challenge it. Outcome: unpredictable."
+        },
+        {
+          "type": "paragraph",
+          "text": "Same claim. Same facts. Same customer. Three different outcomes."
+        },
+        {
+          "type": "quote",
+          "text": "The variable isn't the policy. It isn't the customer. It isn't even the AI. It's the knowledge."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "AFCA'S WORKLOAD ISN'T A MYSTERY TO ANYONE INSIDE CLAIMS",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "From the inside, the dispute pipeline is painfully predictable. Disputes aren't being driven by unreasonable customers. They're being driven by inconsistent interpretation at first touch."
+        },
+        {
+          "type": "paragraph",
+          "text": "When someone lacks technical grounding, ambiguity feels like risk. So they hedge. They decline. They escalate."
+        },
+        {
+          "type": "paragraph",
+          "text": "When someone has ANZIIF training, ambiguity is part of the assessment. It's manageable. It gets resolved."
+        },
+        {
+          "type": "paragraph",
+          "text": "One creates a complaint."
+        },
+        {
+          "type": "paragraph",
+          "text": "One creates a decision."
+        },
+        {
+          "type": "paragraph",
+          "text": "AFCA ends up carrying the weight of claims that should have been settled correctly on day one."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "THIS ISN'T CRITICISM. IT'S REALITY.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The claims staff I've worked with care deeply. But caring isn't the same as being equipped."
+        },
+        {
+          "type": "paragraph",
+          "text": "Insurance is a profession. It has legal foundations, technical frameworks, and principles developed over centuries. We cannot expect people to make complex, high-stakes decisions when we haven't given them the tools to make them."
+        },
+        {
+          "type": "paragraph",
+          "text": "And the cost of pretending otherwise is now visible everywhere:"
+        },
+        {
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "disputes climbing",
+            "customer trust eroding",
+            "operational costs blowing out",
+            "cycle times stretching",
+            "assessor workloads compounding",
+            "insurer reputations taking avoidable hits"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "I've watched every one of these play out firsthand."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "THE FIX IS SIMPLE. THE QUESTION IS WHETHER WE WANT IT.",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "If we want consistency, fairness, and fewer disputes — and if we want AI to help rather than accelerate dysfunction — we need to rebuild the technical backbone of claims."
+        },
+        {
+          "type": "paragraph",
+          "text": "That starts with qualifications."
+        },
+        {
+          "type": "paragraph",
+          "text": "ANZIIF Tier 1 and Tier 2 should be baseline, not optional. Not \"nice to have.\" Not \"we'll get to it later.\" Baseline."
+        },
+        {
+          "type": "paragraph",
+          "text": "We wouldn't let a solicitor practise without legal training. We wouldn't let a surgeon operate without medical education. Yet somehow we've convinced ourselves that claims — a function requiring legal interpretation, technical assessment, and principled judgement — can run on scripts and goodwill."
+        },
+        {
+          "type": "paragraph",
+          "text": "It can't."
+        },
+        {
+          "type": "quote",
+          "text": "You cannot build a high-performing claims function on process alone. You build it on judgement. And judgement is built on knowledge."
+        },
+        {
+          "type": "paragraph",
+          "text": "The gap is real."
+        },
+        {
+          "type": "paragraph",
+          "text": "The cost is real."
+        },
+        {
+          "type": "paragraph",
+          "text": "The fix is available."
+        },
+        {
+          "type": "paragraph",
+          "text": "The only thing missing is the decision to prioritise it."
+        }
+      ]
+    }
+  ]
+}
