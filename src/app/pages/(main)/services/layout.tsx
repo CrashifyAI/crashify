@@ -11,6 +11,14 @@ export const metadata: Metadata = {
         description:
             'Desktop assessments, onsite inspections, total loss, third party fair and reasonable, rectification and post-repair inspections. Australia-wide.',
         url: '/pages/services',
+        images: [
+            {
+                url: '/opengraph-image.png',
+                width: 1200,
+                height: 630,
+                alt: 'Crashify logo',
+            },
+        ],
     },
 };
 

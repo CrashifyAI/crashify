@@ -11,6 +11,14 @@ export const metadata: Metadata = {
         description:
             'Call 1300 655 106 or email info@crashify.com.au. We reply to enquiries within one business day.',
         url: '/pages/contact',
+        images: [
+            {
+                url: '/opengraph-image.png',
+                width: 1200,
+                height: 630,
+                alt: 'Crashify logo',
+            },
+        ],
     },
 };
 

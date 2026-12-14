@@ -8,6 +8,14 @@ export const metadata = {
         description:
             'How Crashify collects, uses and protects personal information.',
         url: '/pages/privacy',
+        images: [
+            {
+                url: '/opengraph-image.png',
+                width: 1200,
+                height: 630,
+                alt: 'Crashify logo',
+            },
+        ],
     },
 };
 

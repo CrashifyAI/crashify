@@ -11,6 +11,14 @@ export const metadata: Metadata = {
         description:
             "Terms and conditions for Crashify's motor vehicle assessing services.",
         url: '/pages/terms',
+        images: [
+            {
+                url: '/opengraph-image.png',
+                width: 1200,
+                height: 630,
+                alt: 'Crashify logo',
+            },
+        ],
     },
 };
 
