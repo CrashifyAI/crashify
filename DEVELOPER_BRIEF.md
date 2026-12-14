@@ -131,7 +131,8 @@ Tick each item when it is done.
 - [x] Blog page main heading (h1). Done in pull request #10.
 - [ ] Compress the heavy images: `404.png` (7 MB), `chatbot.png` (1 MB), `UAC.jpg` (0.8 MB).
 - [ ] The site fixes pull request also corrects the business details (structured data) and adds `public/llms.txt`. No action beyond merging.
-- [ ] Google Search Console: add the TXT verification record for crashify.com.au in the Vercel DNS settings (Type TXT, Name @). Fady sends you the value directly. Tell Fady when it is added so he can click Verify, then he submits the sitemap after the site fixes are merged.
+- [ ] Google Search Console: add the TXT verification record for crashify.com.au in the Vercel DNS settings (Type TXT, Name @). Fady sends you the value directly. Tell Fady when it is added so he can click Verify, then he submits the sitemap after the site fixes are merged. **Now optional:** pull request #10 carries Google's and Bing's ownership meta tags, so both consoles can be verified as soon as #10 is live. The TXT record is still welcome, since it also covers the address without "www".
+- [ ] Pull request #10 adds two hidden meta tags to `src/app/layout.tsx` (`google-site-verification` and `msvalidate.01`). They prove site ownership to Google Search Console and Bing Webmaster Tools. Please keep them when merging.
 
 | Page | Title | Description |
 | --- | --- | --- |
