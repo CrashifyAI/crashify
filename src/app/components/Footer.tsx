@@ -47,7 +47,7 @@ export default function Footer() {
             icon: Linkedin,
         },
         { href: 'https://x.com/crashifyau?s=21', icon: X },
-        { href: 'https://www.youtube.com/watch?v=09z270QoPGg', icon: Youtube },
+        { href: 'https://www.youtube.com/@CrashifyPtyLtd', icon: Youtube },
     ];
 
     const bottomLinks = [
