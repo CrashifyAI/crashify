@@ -1,0 +1,443 @@
+{
+  "title": "The Workforce Squeeze: What's Working — and What Isn't",
+  "slug": "the-workforce-squeeze",
+  "publicationDate": "2026-07-01T00:00:00.000Z",
+  "author": {
+    "name": "Fady Tadros",
+    "followers": 0
+  },
+  "category": "Assessor Column",
+  "summary": "ACIA, insurer partnerships, school-based apprenticeships and the migration door are all moving. None of them are moving fast enough for what 2036 looks like.",
+  "firstPublished": {
+    "publication": "Paint & Panel",
+    "issue": "July/August 2026",
+    "url": "https://online.flipbuilder.com/YaffaMedia/gvfx/#p=18"
+  },
+  "authorBio": "Fady Tadros is Director and Motor Vehicle Assessor at Crashify Pty Ltd.",
+  "tags": [
+    "Workforce",
+    "Apprentices",
+    "Collision repair"
+  ],
+  "article": [
+    {
+      "type": "section",
+      "heading": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "If you're trying to hire a panel beater right now, the average wait is 9.1 months. Spray painter, 8.9. Crash repair assembler, 7.3. Estimator, 9.4. Those are Capricorn's State of the Nation Special Report: The Skills Shortage numbers, and they haven't improved."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Australian Automotive Aftermarket Association puts the national technician shortfall at around 40,000 — roughly 27,000 qualified roles and 13,500 apprentice positions unfilled. Jobs and Skills Australia's 2025 Occupation Shortage Report shows trades vacancy fill rates sitting at 57 per cent — almost half of all advertised trade jobs go unfilled, even after extended recruitment."
+        },
+        {
+          "type": "paragraph",
+          "text": "Collision repair carries a disproportionate share of that gap. Capricorn's research found 61 per cent of paint and panel businesses are struggling to find skilled staff — eighteen percentage points above the wider industry — and only 22 per cent consider themselves adequately staffed."
+        },
+        {
+          "type": "paragraph",
+          "text": "The conversation has shifted. Two years ago the industry was asking whether there was a problem. Now it's asking what's working, what isn't, and what 2036 looks like if the current trajectory holds."
+        },
+        {
+          "type": "paragraph",
+          "text": "This piece tries to answer all three."
+        },
+        {
+          "type": "image",
+          "src": "/blog/the-workforce-squeeze/figure-1-workforce-composition.png",
+          "alt": "Figure 1, Australian collision repair workforce composition by role, indicative 2026: panel beaters 40%, spray painters 25%, strip and fit 15%, estimators 10%, diagnostics and ADAS 5%, apprentices and support 5%.",
+          "caption": "Figure 1: Australian collision repair workforce composition, indicative 2026."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Where the gap is coming from",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Six forces. All pulling in the same direction."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Youth pipeline",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "School-leaver interest in collision trades has fallen for two decades. The industry's public image has not kept pace with what the work actually involves now — bonded aluminium structures, ADAS calibration, OEM-certified workflows. ACIA was formed in 2023 specifically to close this perception gap."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Apprentice attrition",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "This is the sharpest data point in the entire workforce conversation. Capricorn's State of the Nation found that 83 per cent of paint and panel businesses have employed an apprentice — the highest engagement of any aftermarket sector and ten percentage points above the national average. But 71 per cent of those shops have lost an apprentice before completion. The industry is not reluctant to train. The industry is haemorrhaging the apprentices it does train. That distinction matters enormously for where the fix has to land."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Retention infrastructure",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The reasons apprentices walk before completion are well documented: low first-year wages relative to construction and mining, inconsistent mentoring, exposure to repetitive low-skill tasks during early years, and a generational mismatch in workplace expectations. None of these are individual-shop failures. They are structural gaps the industry has not yet built the systems to close."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Migration friction",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Core automotive trades were added to the Core Skills Occupation List in December 2024. That should help. In practice, Trades Recognition Australia (TRA) assessments still run six to twelve months, English requirements screen out competent tradespeople from non-English source markets, and visa throughput is capped. The CSOL door is open. The corridor behind it is narrow."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Insurer pressure",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Collision labour rates have moved in single-digit percentages over a decade in which materials, equipment, energy, compliance and OEM procedure costs have risen substantially. This is the force that connects everything else: shops cannot fund the structured mentoring, the senior-technician time, or the wage competitiveness that retention requires — because the margin to fund those things no longer exists."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Technology complexity",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "EV, ADAS and OEM-mandated procedures have raised the technical floor faster than the VET system has adapted. AUSMASA has flagged this directly: RTOs frequently lack the equipment and the procedural access to train to current standards."
+        },
+        {
+          "type": "paragraph",
+          "text": "Underneath all of it sits the demographic bulge. The senior technicians who came in during the 1980s and 1990s intakes are now heading for retirement. AUSMASA estimates around 12 per cent of the broader automotive workforce is at or near retirement age. In collision specifically, the proportion is higher."
+        },
+        {
+          "type": "image",
+          "src": "/blog/the-workforce-squeeze/figure-2-six-force-workforce-model.png",
+          "alt": "Figure 2, The six-force workforce model: youth pipeline collapse, apprentice attrition, retention infrastructure, migration friction, insurer margin pressure and technology complexity, each feeding the collision workforce gap.",
+          "caption": "Figure 2: The six-force collision workforce model — each force amplifies the next."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What's working",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Several things are. They are not yet operating at the scale required, but they are real."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "ACIA",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Rob Bartlett, Carl Bizon and Paint & Panel's own Sam Street founded the Australian Collision Industry Alliance in 2023 with a specific brief: coordinate the industry's response to its own labour crisis. Three years in, ACIA has a national footprint at careers expos, a growing member base, and platinum-level partnership from Toyota Australia alongside renewed support from Suncorp. The model — repairers, insurers, OEMs and training providers funding a single coordinating body — is the right one. The question is volume."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Insurer engagement",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "NRMA Insurance joined ACIA in late 2025. David Wilkes, NRMA's Executive Manager Motor Repair Supply Chain, framed it as recognition that workforce sustainability is a claims-cost issue, not just a repairer issue. Suncorp recommitted to a second multi-year partnership term — the first insurer to do so. This matters because the structural fix requires insurers to fund what their own pricing pressure makes shops unable to fund."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "School-based apprenticeships",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The data is patchy, but where SBATs have been run well — typically through MTA networks and committed MSOs — retention has been materially better than mainstream apprenticeships. A school-based apprentice walks in already partly engaged, with school structure supporting attendance and progression."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Privately funded training centres",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Fortress, Sheen, AMA and others operate in-house apprentice training that consistently outperforms the open market. These are private-sector responses to a public-good problem. They work."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The CSOL listing itself",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Even with the corridor friction, the December 2024 inclusion is the strongest migration signal in fifteen years. The scaffolding is now in place. The job is to widen the corridor."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Capricorn Rising Stars",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Now in its eighth year, the program has profiled apprentices who would otherwise have been invisible to the wider industry. Lachlan Madsen, the 2025 overall winner, started in a family garage handing his father spanners. The pipeline this surfaces — kids who already love the work — is exactly the cohort the industry needs to retain."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What isn't working",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Equally honest reckoning."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Apprentice retention",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Seventy-one per cent. That is the number that matters more than any other in this conversation. Until the wage structure, the mentoring frameworks, and the first-year work mix are restructured, the industry will continue to lose three apprentices out of every four it hires."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "RTO equipment for EV and ADAS",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The training infrastructure for the work the industry actually does is years behind. Without OEM procedural access and co-funded calibration infrastructure, RTOs cannot graduate technicians ready for current vehicles."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "TRA processing",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Six-to-twelve-month assessment times functionally cap migration intake. A six-week target is technically achievable. Political prioritisation is the missing ingredient."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Estimator training",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Estimators are now making ADAS scoping, OEM procedural and structural decisions that the current estimator pathways were not designed to cover. This is a quiet but compounding risk."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Insurer labour rate frameworks",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Until rate structures explicitly fund training time, supervision capacity and senior technician retention, shops will continue to be financially penalised for doing the very work the industry needs them to do."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What 2036 actually looks like",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Three scenarios. The Australian collision workforce currently sits at approximately 22,000 active tradespeople. Demand by 2036 — driven by vehicle parc growth, ADAS calibration labour and EV procedural complexity, net of any claim-frequency decline — lands at the equivalent of 32,000 to 34,000 technicians."
+        },
+        {
+          "type": "paragraph",
+          "text": "Status quo. Apprentice retention stays at current levels. Migration delivers an average of 250 net qualified entrants annually. Retirements of 7,000 to 8,000 over the decade leave the workforce at 18,000 to 19,000. Gap: 13,000 to 16,000 short. That is not a shortage. That is a service-capacity collapse — extended cycle times, more total losses, regional service deserts."
+        },
+        {
+          "type": "paragraph",
+          "text": "Moderate reform. Apprentice retention lifts to around 50 to 60 per cent through better mentoring and wage structures. Migration intake rises to around 600 per year. The workforce holds close to current size at 23,000 to 24,000. Gap: 8,000 to 11,000 short. The industry survives. It remains permanently constrained. Well-capitalised operators cope. Regional and independent shops struggle."
+        },
+        {
+          "type": "paragraph",
+          "text": "Deliberate intervention. Apprentice retention reaches 70 per cent or above. Migration delivers around 1,100 net qualified entrants per year through TRA reform. The workforce grows to 27,000 to 29,000. Gap: 3,000 to 6,000 short. Still tight. Manageable. Innovation-capable."
+        },
+        {
+          "type": "paragraph",
+          "text": "The deliberate intervention path is not aspirational. It requires five things to happen in parallel: TRA reform, an insurer labour-rate training contribution, an OEM procedural-access framework for RTOs, an SBAT scale-up in culturally diverse and regional catchments, and a national apprentice retention program addressing wages, mentoring and rotation. None of those is technically impossible. All of them require political and commercial commitment that does not yet exist at scale."
+        },
+        {
+          "type": "image",
+          "src": "/blog/the-workforce-squeeze/figure-3-workforce-forecast-2036.png",
+          "alt": "Figure 3, Australia's collision workforce in 2036: three scenarios (status quo, moderate reform, deliberate intervention) with workforce supply, demand and net shortfall.",
+          "caption": "Figure 3: Ten-year workforce forecast — three scenarios for 2036."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The second-generation question",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "One factor will quietly do more for the workforce than any single policy lever."
+        },
+        {
+          "type": "paragraph",
+          "text": "Australia's next cohort of collision technicians will not look like the previous one. The demographic group most likely to enter trades over the next decade — based on school-leaver demographics, family business participation rates and ABS migration data — is second-generation Australians from South Asian, Middle Eastern, North African, Pacific and Southeast Asian backgrounds."
+        },
+        {
+          "type": "paragraph",
+          "text": "These communities retain a strong cultural respect for skilled trades. They are over-represented in family workshops already. They do not face the English-language barrier of first-generation migrants. And they align well with the trade-to-ownership pathway that has always been the strongest retention mechanism in collision repair."
+        },
+        {
+          "type": "paragraph",
+          "text": "Industry recruitment messaging that explicitly targets these communities — through community media, multicultural channels, and SBATs in diverse catchments — is the single highest-yield demand-side intervention available. It is not a diversity program. It is workforce realism."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "EV and ADAS — threat or accelerator",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The honest answer: both, depending on the shop."
+        },
+        {
+          "type": "paragraph",
+          "text": "Where a workshop is equipped to expose apprentices to ADAS calibration and EV high-voltage work within their first six months, attraction and retention measurably improve. AUSMASA has confirmed this directly. The technology attracts a different type of school leaver — one drawn to systems and diagnostics, not turned away by the perception of low-skill manual work."
+        },
+        {
+          "type": "paragraph",
+          "text": "The risk is bifurcation. A two-tier industry is emerging: technology-equipped shops with viable workforce pipelines, and traditional shops increasingly unable to attract or retain staff. The next decade will widen that gap, not close it."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "What needs to happen, in plain terms",
+      "content": []
+    },
+    {
+      "type": "section",
+      "heading": "Repairers",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Restructure first-year apprentice rotations to expose them to ADAS and EV work within six months, not year three; adopt structured mentoring frameworks (informal mentoring is the largest single contributor to attrition); recruit from culturally diverse catchments through ACIA channels."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Insurers",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Introduce an auditable training contribution component in labour rate frameworks; preferentially allocate work to shops meeting transparent training and retention thresholds; co-fund RTO calibration and EV infrastructure; expand the model established by Suncorp and NRMA."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Government",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Reform TRA throughput to a six-week target for CSOL automotive trades; introduce final-year and post-completion bonuses for collision apprentices; scale SBATs in regional and outer-metro catchments; fund a national EV/ADAS training infrastructure program tied to OEM procedural access."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "OEMs",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Open procedural and diagnostic data to certified RTOs under controlled access frameworks; sponsor named apprenticeship cohorts; recognise repairer training investment in network certification scoring."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Training providers",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Co-locate EV and ADAS infrastructure with OEM and insurer partners; modernise estimator training to include ADAS scoping and OEM procedural literacy; invest in trainer upskilling — the trainer cohort is itself ageing."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "The bottom line",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The crisis is solvable. The next 24 months will determine which of the three scenarios the industry occupies in 2036."
+        },
+        {
+          "type": "paragraph",
+          "text": "The instruments are in place. ACIA. The CSOL listing. School-based apprenticeships. Insurer partnerships. Private training centres. The Rising Stars program. What is not yet in place is committed, coordinated scale — and a national push on the one number that matters most: getting more than 29 per cent of apprentices through to completion."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is now the industry's central project. The shops feeling the squeeze every day already know it. The question is whether the rest of the system catches up in time."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Sources",
+      "content": [
+        {
+          "type": "references",
+          "references": [
+            {
+              "text": "Capricorn Society, State of the Nation Special Report: The Skills Shortage (2023) and State of the Nation annual reports (2024, 2025)."
+            },
+            {
+              "text": "Australian Automotive Aftermarket Association (AAAA) — industry workforce estimates."
+            },
+            {
+              "text": "Jobs and Skills Australia (JSA), 2025 Occupation Shortage Report."
+            },
+            {
+              "text": "Mining and Automotive Skills Alliance (AUSMASA), Automotive Research Bulletin, September 2025."
+            },
+            {
+              "text": "Australian Collision Industry Alliance (ACIA)."
+            },
+            {
+              "text": "Department of Home Affairs — Core Skills Occupation List (December 2024)."
+            },
+            {
+              "text": "Motor Trades Association of Australia."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

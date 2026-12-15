@@ -1,0 +1,121 @@
+{
+  "title": "Physics doesn't lie",
+  "slug": "physics-doesnt-lie",
+  "publicationDate": "2026-11-01T00:00:00.000Z",
+  "author": {
+    "name": "Fady Tadros",
+    "followers": 0
+  },
+  "category": "Assessor Column",
+  "summary": "Assessor Fady Tadros of Crashify on why AI-edited photos make the assessor's eye more valuable, not less.",
+  "firstPublished": {
+    "publication": "Paint & Panel",
+    "issue": "November/December 2026",
+    "url": "https://online.flipbuilder.com/YaffaMedia/avyf/#p=16"
+  },
+  "authorBio": "Fady Tadros is Director and Motor Vehicle Assessor at Crashify Pty Ltd.",
+  "tags": [
+    "AI",
+    "Claims fraud",
+    "Motor assessing"
+  ],
+  "article": [
+    {
+      "type": "section",
+      "heading": null,
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "# Physics doesn't lie"
+        },
+        {
+          "type": "paragraph",
+          "text": "Every motor claim I assess starts with a photo. For most of my career, that photo was the most reliable thing on the file. That assumption no longer holds."
+        },
+        {
+          "type": "paragraph",
+          "text": "In March, Verisk research found 98 per cent of insurers agree AI editing tools are fuelling an increase in digital insurance fraud, and 76 per cent say AI-altered claim submissions have become more sophisticated in the past year. Readiness tells a different story. An ACFE and SAS study found only 7 per cent of anti-fraud professionals say their organisations are more than moderately prepared to detect or prevent AI-fuelled fraud (Figure 1)."
+        },
+        {
+          "type": "image",
+          "src": "/blog/physics-doesnt-lie/figure-1-readiness-gap.png",
+          "alt": "Figure 1, The readiness gap: 98% of insurers agree AI editing tools are fuelling digital insurance fraud; 76% report AI-altered claim submissions grew more sophisticated in the past year; 7% of anti-fraud professionals say their organisations are more than moderately prepared for AI-fuelled fraud.",
+          "caption": "Figure 1: The readiness gap. Sources: Verisk insurance fraud research, March 2026 (98%, 76%); ACFE and SAS, 2026 Anti-Fraud Technology Benchmarking Report (7%). Crashify | Paint & Panel"
+        },
+        {
+          "type": "paragraph",
+          "text": "The money is already significant. The Insurance Council of Australia reported $560 million in opportunistic motor and property fraud detected in 2023, with an estimated $400 million undetected each year. In the UK, motor made up more than seven in 10 fraudulent claims Aviva detected in 2025, and Aviva reports a growing number supported by AI-generated images. Admiral's detected fraud rose 71 per cent in the same year. I have not seen equivalent Australian figures on AI-altered claim images. That is a gap, not a reassurance."
+        },
+        {
+          "type": "paragraph",
+          "text": "From the assessing chair, the problem is simple. A generative tool can add a dent to a clean door, deepen a scratch, swap a number plate or reuse one claim's damage on another. What it cannot do is make that damage obey physics (Figure 2)."
+        },
+        {
+          "type": "image",
+          "src": "/blog/physics-doesnt-lie/figure-2-pixels-versus-physics.png",
+          "alt": "Figure 2, Pixels versus physics: what AI can fake (scratches, dent shading, number plates, glass damage, backgrounds, depth of damage) compared with what physics won't fake (direction of force, crush depth, paint transfer, panel gap shift, glass fracture origin, damage height).",
+          "caption": "Figure 2: Pixels versus physics. Source: Crashify assessing practice. Indicative, not exhaustive. Crashify | Paint & Panel"
+        },
+        {
+          "type": "paragraph",
+          "text": "Real impact damage follows a direction of force. Crush depth matches the energy involved. Paint transfer matches the other vehicle. Shut lines move when the structure moves. Light reflects off a deformed panel differently from a flat one. Sensor faults, fluid loss and debris line up with the point of impact. A fabricated image might pass a glance. It rarely survives a trained eye asking whether the whole story holds together."
+        },
+        {
+          "type": "paragraph",
+          "text": "That is why one industry trend concerns me. More simple claims are now settled automatically on photos alone. For genuine low-value claims, that is efficient and good for customers. But a fully automated, photo-only claim has no point at which anyone tests the image against the vehicle (Figure 3)."
+        },
+        {
+          "type": "image",
+          "src": "/blog/physics-doesnt-lie/figure-3-where-a-doctored-image-gets-caught.png",
+          "alt": "Figure 3, Where a doctored image gets caught: step 1 photo upload checks nothing yet; step 2 automated triage checks the pixels; step 3 desktop assessor checks the physics; step 4 physical inspection checks the vehicle. A fully automated, photo-only claim stops at step 2.",
+          "caption": "Figure 3: Where a doctored image gets caught. Illustrative claim pathway. Crashify | Paint & Panel"
+        },
+        {
+          "type": "paragraph",
+          "text": "Technology is part of the answer. Modern assessing platforms can check image metadata, match near-identical photos across unrelated claims, compare the damage against the incident description and catch line items repeated across estimates and supplementaries. I use these tools daily. They should be raising the questions. They shouldn't be the ones deciding."
+        },
+        {
+          "type": "paragraph",
+          "text": "The answer is not to slow every claim down. It is to route the right ones to a person: claims the platform flags, where photos and incident description disagree, where the value justifies it, or where the vehicle cannot be produced. A desktop assessor reading the file against physics, with a physical inspection behind them when needed, is a control editing tools cannot get past."
+        },
+        {
+          "type": "paragraph",
+          "text": "Australian regulation is moving the same way. From December 2026, changes to the federal Privacy Act require insurers and other organisations to disclose in their privacy policies when computer programs make, or substantially help make, decisions that significantly affect individuals, such as approving or declining a claim. Showing that a qualified person reviewed a disputed claim will matter more, not less."
+        },
+        {
+          "type": "paragraph",
+          "text": "The camera may have stopped telling the truth. The vehicle hasn't."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Sources",
+      "content": [
+        {
+          "type": "references",
+          "references": [
+            {
+              "text": "Verisk, \"AI Editing Tools Are Fueling a New Era of Insurance Fraud\" (17 March 2026)"
+            },
+            {
+              "text": "ACFE and SAS, 2026 Anti-Fraud Technology Benchmarking Report (25 March 2026)"
+            },
+            {
+              "text": "Insurance Council of Australia, \"Insurance industry boosts fight against fraud and scams\" (21 May 2024)"
+            },
+            {
+              "text": "Insurance Business UK, \"Aviva detects record £233 million in fraud as AI tools and ghost broking accelerate\" (8 June 2026)"
+            },
+            {
+              "text": "Admiral Group, \"The White Lie Effect: 1 in 8 people admit to exaggerating insurance claims\" (7 April 2026)"
+            },
+            {
+              "text": "Privacy and Other Legislation Amendment Act 2024 (Cth), amending the Privacy Act 1988 (Cth), automated decision-making provisions commencing 10 December 2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

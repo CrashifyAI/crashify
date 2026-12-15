@@ -1,9 +1,62 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getArticleSlug } from '@/app/actions/getArticleSlug';
+import type { ArticleContentBlock } from '@/server/types/article';
 
-export default async function ArticleDetailPage({ params }: { params: { slug: string } }) {
+type PageProps = { params: Promise<{ slug: string }> };
+
+// The "Keep Reading" section has no related articles yet, so it stays hidden.
+const SHOW_RELATED_ARTICLES = false;
+
+// Next.js 15 and later pass the route params as a Promise.
+async function readSlug(params: PageProps['params']) {
+    const { slug } = await params;
+    try {
+        return decodeURIComponent(slug);
+    } catch {
+        return slug;
+    }
+}
+
+// Title, description and canonical address for each article page.
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+    const slug = await readSlug(params);
+    try {
+        const article = await getArticleSlug(slug);
+        const description =
+            article.summary ??
+            `${article.title}. An article by ${article.author.name}, Crashify.`;
+        const path = `/pages/blog/${encodeURIComponent(article.slug)}`;
+        return {
+            title: `${article.title} | Crashify`,
+            description,
+            alternates: { canonical: path },
+            openGraph: {
+                type: 'article',
+                url: path,
+                title: article.title,
+                description,
+                publishedTime: article.publicationDate,
+                authors: [article.author.name],
+                images: [
+                    {
+                        url: '/opengraph-image.png',
+                        width: 1200,
+                        height: 630,
+                        alt: 'Crashify logo',
+                    },
+                ],
+            },
+        };
+    } catch {
+        return { title: 'Article | Crashify' };
+    }
+}
+
+export default async function ArticleDetailPage({ params }: PageProps) {
     // Fetch the article data based on the slug
-    const article = await getArticleSlug(params.slug);
+    const slug = await readSlug(params);
+    const article = await getArticleSlug(slug);
 
 
     // function for reading time
@@ -25,13 +78,10 @@ export default async function ArticleDetailPage({ params }: { params: { slug: st
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12 sm:py-20">
                     <div className="mb-6 flex items-center gap-4 text-xs sm:text-sm font-bold">
                         <span className="bg-red-600 text-black px-4 py-2 uppercase">
-                            {/* {article.category} */} AI
+                            {article.category ?? 'Article'}
                         </span>
                         <span className="text-gray-500">
                             {readDate(article.publicationDate)}
-                        </span>
-                        <span className="text-gray-500">
-                            {article.author.followers} views
                         </span>
 
                         <Link
@@ -46,9 +96,11 @@ export default async function ArticleDetailPage({ params }: { params: { slug: st
                         {article.title}
                     </h1>
 
-                    <p className="text-xl sm:text-2xl text-gray-400 mb-8 leading-relaxed">
-                        {article.title}
-                    </p>
+                    {article.summary && (
+                        <p className="text-xl sm:text-2xl text-gray-400 mb-8 leading-relaxed">
+                            {article.summary}
+                        </p>
+                    )}
 
                     <div className="flex items-center justify-between border-t-2 border-b-2 border-zinc-800 py-6">
                         <div className="flex items-center gap-4">
@@ -67,6 +119,27 @@ export default async function ArticleDetailPage({ params }: { params: { slug: st
                                 <p className="text-xs sm:text-sm text-gray-500">
                                     {readDate(article.publicationDate)}
                                 </p>
+                                {article.firstPublished && (
+                                    <p className="text-xs sm:text-sm text-gray-500">
+                                        First published in{' '}
+                                        {article.firstPublished.url ? (
+                                            <a
+                                                href={article.firstPublished.url}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="underline hover:text-red-600 transition-colors"
+                                            >
+                                                {article.firstPublished.publication},{' '}
+                                                {article.firstPublished.issue}
+                                            </a>
+                                        ) : (
+                                            <>
+                                                {article.firstPublished.publication},{' '}
+                                                {article.firstPublished.issue}
+                                            </>
+                                        )}
+                                    </p>
+                                )}
                             </div>
                         </div>
                         {/* <button
@@ -85,14 +158,19 @@ export default async function ArticleDetailPage({ params }: { params: { slug: st
                 </div>
             </section>
 
-            {/* Featured Image */}
-            <div className="border-b-4 border-zinc-800">
-                <div className="max-w-6xl mx-auto">
-                    <div className="bg-gradient-to-br from-zinc-800 to-black h-64 sm:h-96 lg:h-[500px] flex items-center justify-center text-8xl sm:text-9xl">
-                        {/* {article.image} */} image
+            {/* Featured Image (shown only when the article has one) */}
+            {article.featuredImage && (
+                <div className="border-b-4 border-zinc-800">
+                    <div className="max-w-6xl mx-auto">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                            src={article.featuredImage.src}
+                            alt={article.featuredImage.alt}
+                            className="w-full h-auto"
+                        />
                     </div>
                 </div>
-            </div>
+            )}
 
             <article className="max-w-3xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
                 <div className="prose prose-invert prose-lg max-w-none">
@@ -107,12 +185,7 @@ export default async function ArticleDetailPage({ params }: { params: { slug: st
 
                             {/* Section Content */}
                             {section.content.map((content, j) => {
-                                interface ContentType {
-                                    type: 'paragraph' | 'quote' | 'list';
-                                    text?: string;
-                                    items?: string[];
-                                }
-                                const c = content as ContentType;
+                                const c = content as ArticleContentBlock;
 
                                 if (c.type === 'paragraph') {
                                     return (
@@ -135,6 +208,68 @@ export default async function ArticleDetailPage({ params }: { params: { slug: st
                                                 “{c.text}”
                                             </p>
                                         </div>
+                                    );
+                                }
+
+                                if (c.type === 'image') {
+                                    return (
+                                        <figure key={j} className="my-12">
+                                            {/* eslint-disable-next-line @next/next/no-img-element */}
+                                            <img
+                                                src={c.src}
+                                                alt={c.alt}
+                                                loading="lazy"
+                                                className="w-full h-auto rounded-lg border-2 border-zinc-800 bg-white"
+                                            />
+                                            {c.caption && (
+                                                <figcaption className="text-sm text-gray-500 mt-3">
+                                                    {c.caption}
+                                                </figcaption>
+                                            )}
+                                        </figure>
+                                    );
+                                }
+
+                                if (c.type === 'callToAction') {
+                                    return (
+                                        <p key={j} className="mb-6">
+                                            <a
+                                                href={c.url}
+                                                className="font-bold text-red-600 hover:text-white transition-colors"
+                                            >
+                                                {c.text} →
+                                            </a>
+                                        </p>
+                                    );
+                                }
+
+                                if (
+                                    c.type === 'references' &&
+                                    c.references &&
+                                    c.references.length > 0
+                                ) {
+                                    return (
+                                        <ol
+                                            key={j}
+                                            className="list-decimal pl-6 space-y-2 text-sm text-gray-400"
+                                        >
+                                            {c.references.map((ref, k) => (
+                                                <li key={k}>
+                                                    {ref.url ? (
+                                                        <a
+                                                            href={ref.url}
+                                                            target="_blank"
+                                                            rel="noopener noreferrer"
+                                                            className="underline hover:text-red-600 transition-colors"
+                                                        >
+                                                            {ref.text}
+                                                        </a>
+                                                    ) : (
+                                                        ref.text
+                                                    )}
+                                                </li>
+                                            ))}
+                                        </ol>
                                     );
                                 }
 
@@ -201,9 +336,11 @@ export default async function ArticleDetailPage({ params }: { params: { slug: st
                             <h3 className="text-xl sm:text-2xl font-black mb-2">
                                 About {article.author.name}
                             </h3>
-                            <p className="text-gray-400 mb-4 leading-relaxed">
-                                {/* {article.authorBio} */}
-                            </p>
+                            {article.authorBio && (
+                                <p className="text-gray-400 mb-4 leading-relaxed">
+                                    {article.authorBio}
+                                </p>
+                            )}
                             <a
                                 href="https://www.linkedin.com/newsletters/crashify-ai-powered-solution-7202494885646528513/"
                                 target="_blank"
@@ -218,32 +355,34 @@ export default async function ArticleDetailPage({ params }: { params: { slug: st
                 </div>
             </section>
 
-            {/* Related Articles */}
-            <section className="bg-black">
-                <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
-                    <h2 className="text-3xl sm:text-4xl font-black mb-8 sm:mb-12">
-                        Keep Reading
-                    </h2>
-                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-                        {/* {relatedArticles.map((related, index) => (
-                            <div
-                                key={index}
-                                className="bg-zinc-900 border-2 border-zinc-800 p-6 hover:border-red-600 transition-all cursor-pointer group"
-                            >
-                                <span className="text-xs font-black text-red-600 uppercase mb-3 block">
-                                    {related.category}
-                                </span>
-                                <h3 className="text-xl font-black mb-3 group-hover:text-red-600 transition-colors">
-                                    {related.title}
-                                </h3>
-                                <span className="text-sm text-gray-500 font-bold">
-                                    {related.time}
-                                </span>
-                            </div>
-                        ))} */}
+            {/* Related Articles: hidden until related articles are built. */}
+            {SHOW_RELATED_ARTICLES && (
+                <section className="bg-black">
+                    <div className="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20">
+                        <h2 className="text-3xl sm:text-4xl font-black mb-8 sm:mb-12">
+                            Keep Reading
+                        </h2>
+                        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                            {/* {relatedArticles.map((related, index) => (
+                                <div
+                                    key={index}
+                                    className="bg-zinc-900 border-2 border-zinc-800 p-6 hover:border-red-600 transition-all cursor-pointer group"
+                                >
+                                    <span className="text-xs font-black text-red-600 uppercase mb-3 block">
+                                        {related.category}
+                                    </span>
+                                    <h3 className="text-xl font-black mb-3 group-hover:text-red-600 transition-colors">
+                                        {related.title}
+                                    </h3>
+                                    <span className="text-sm text-gray-500 font-bold">
+                                        {related.time}
+                                    </span>
+                                </div>
+                            ))} */}
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
+            )}
 
             {/* Footer */}
             <footer className="border-t-4 border-red-600 bg-zinc-900"></footer>
