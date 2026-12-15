@@ -3,7 +3,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import dbConnect from '@/server/config/mongoDb';
 import Article from '@/server/models/Article';
-import { findFileArticle } from '@/server/content/articles';
+import { findFileArticle, withoutEmDashes } from '@/server/content/articles';
 
 // --- FETCH a single article by its slug ---
 export async function GET(
@@ -30,7 +30,12 @@ export async function GET(
         // This time, we do NOT use .select() because we want all the content
         const article = await Article.findOne({ slug: slug });
         if (article) {
-            return NextResponse.json(article, { status: 200 });
+            // Shown without em dashes. The stored article is not changed.
+            const plain = withoutEmDashes(JSON.parse(JSON.stringify(article)));
+            return NextResponse.json(
+                { ...plain, slug: article.slug },
+                { status: 200 }
+            );
         }
     } catch (error) {
         console.error(error);

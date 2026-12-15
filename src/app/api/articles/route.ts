@@ -3,7 +3,11 @@
 import { NextResponse } from 'next/server';
 import dbConnect from '@/server/config/mongoDb';
 import Article from '@/server/models/Article';
-import { fileArticleSummaries } from '@/server/content/articles';
+import {
+    fileArticleSummaries,
+    teaserForDatabaseArticle,
+    withoutEmDashes,
+} from '@/server/content/articles';
 
 // --- CREATE a new article ---
 // Article upload through this address is turned off.
@@ -20,7 +24,11 @@ export const revalidate = 3600;
 // The list holds the articles in the database plus the articles kept as files.
 export async function GET() {
     const fromFiles = fileArticleSummaries();
-    let fromDatabase: { slug: string; publicationDate: string | Date }[] = [];
+    let fromDatabase: {
+        slug: string;
+        publicationDate: string | Date;
+        summary?: string;
+    }[] = [];
     let databaseFailed = false;
 
     try {
@@ -35,6 +43,16 @@ export async function GET() {
         console.error(error);
         databaseFailed = true;
     }
+
+    // Database articles: no em dashes, and a card line where there is no summary.
+    fromDatabase = fromDatabase.map((article) => {
+        const plain = withoutEmDashes(JSON.parse(JSON.stringify(article)));
+        return {
+            ...plain,
+            slug: article.slug,
+            summary: plain.summary ?? teaserForDatabaseArticle(article.slug),
+        };
+    });
 
     // A database article wins when a file has the same slug.
     const databaseSlugs = new Set(fromDatabase.map((a) => a.slug));

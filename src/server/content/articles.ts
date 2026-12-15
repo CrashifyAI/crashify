@@ -56,3 +56,39 @@ export function fileArticleSummaries() {
         summary: article.teaser ?? article.summary,
     }));
 }
+
+// Card lines for the older articles stored in the database, which have no summary.
+const databaseArticleTeasers: Record<string, string> = {
+    'Beyond FNOL: How Crashify Transforms Claims into Settlements':
+        'Insurers focus on the first notice of loss, but customers want a settlement. How faster damage assessment closes that gap.',
+    'A Dynamic Duo in Motor Insurance Damage Assessment':
+        "AI can give a quick preliminary estimate, but assessing vehicle damage still needs an assessor's judgement. Why the two work best together.",
+    'The Near-Future Integration of Image Recognition and Automated Quote Generation':
+        'How image recognition combined with automated quote generation could speed up claims and free assessors for complex cases.',
+    'The Rush for AI in Auto Damage Assessment':
+        'Why insurers and AI developers need solid data, training and industry expertise before deploying AI for vehicle damage assessment.',
+};
+
+export function teaserForDatabaseArticle(slug: string) {
+    return databaseArticleTeasers[slug];
+}
+
+// Site style uses no em dashes. Database articles are shown with each em dash
+// replaced by a comma. The stored article is not changed.
+export function withoutEmDashes<T>(value: T): T {
+    if (typeof value === 'string') {
+        return value.replace(/\s*—\s*/g, ', ') as T;
+    }
+    if (Array.isArray(value)) {
+        return value.map((item) => withoutEmDashes(item)) as T;
+    }
+    if (value && typeof value === 'object' && value.constructor === Object) {
+        return Object.fromEntries(
+            Object.entries(value).map(([key, item]) => [
+                key,
+                withoutEmDashes(item),
+            ])
+        ) as T;
+    }
+    return value;
+}
