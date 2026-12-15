@@ -2,7 +2,10 @@
 
 import dbConnect from '@/server/config/mongoDb';
 import Article from '@/server/models/Article';
-import { fileArticleSummaries } from '@/server/content/articles';
+import {
+    fileArticleSummaries,
+    olderDatabaseArticles,
+} from '@/server/content/articles';
 
 const BASE_URL = 'https://www.crashify.com.au';
 
@@ -21,6 +24,9 @@ const staticPages = [
 // Every article on the blog: the database articles plus the articles kept as files.
 async function fetchPosts() {
     const dates = new Map<string, string>();
+    for (const article of olderDatabaseArticles) {
+        dates.set(article.slug, article.publicationDate);
+    }
     for (const article of fileArticleSummaries()) {
         dates.set(article.slug, String(article.publicationDate).slice(0, 10));
     }
@@ -37,7 +43,8 @@ async function fetchPosts() {
             );
         }
     } catch {
-        // If the database cannot be read, the sitemap still lists the file articles.
+        // If the database cannot be read, the sitemap still lists the file articles
+        // and the older articles named above.
     }
     return [...dates].map(([slug, lastmod]) => ({
         slug: encodeURIComponent(slug),

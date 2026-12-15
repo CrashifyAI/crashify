@@ -92,3 +92,24 @@ export function withoutEmDashes<T>(value: T): T {
     }
     return value;
 }
+
+// The older articles stored in the database, with their publication dates.
+// The sitemap lists them even when the database cannot be read.
+export const olderDatabaseArticles = [
+    {
+        slug: 'Beyond FNOL: How Crashify Transforms Claims into Settlements',
+        publicationDate: '2025-05-29',
+    },
+    {
+        slug: 'A Dynamic Duo in Motor Insurance Damage Assessment',
+        publicationDate: '2025-04-30',
+    },
+    {
+        slug: 'The Near-Future Integration of Image Recognition and Automated Quote Generation',
+        publicationDate: '2025-03-31',
+    },
+    {
+        slug: 'The Rush for AI in Auto Damage Assessment',
+        publicationDate: '2024-11-28',
+    },
+];
