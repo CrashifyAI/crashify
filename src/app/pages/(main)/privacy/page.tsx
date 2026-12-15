@@ -1,13 +1,21 @@
 export const metadata = {
-    title: 'Privacy Policy — Crashify | AI Vehicle Assessments',
+    title: 'Privacy Policy | Crashify',
     description:
-        'Crashify Privacy Policy - How we collect, use, and protect your personal information in accordance with Australian Privacy Principles.',
+        'How Crashify collects, uses and protects personal information.',
+    alternates: { canonical: '/pages/privacy' },
     openGraph: {
-        title: 'Privacy Policy — Crashify',
+        title: 'Privacy Policy | Crashify',
         description:
-            'How we collect, use, and protect your personal information in accordance with Australian Privacy Principles.',
-        url: 'https://crashify.com.au/privacy',
-        images: ['/og-image.jpg'],
+            'How Crashify collects, uses and protects personal information.',
+        url: '/pages/privacy',
+        images: [
+            {
+                url: '/opengraph-image.png',
+                width: 1200,
+                height: 630,
+                alt: 'Crashify logo',
+            },
+        ],
     },
 };
 

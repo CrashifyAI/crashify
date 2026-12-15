@@ -134,7 +134,7 @@ export default function ServicesPage() {
 
     const services = [
         {
-            title: 'Comprehensive Damage Assessment',
+            title: 'Vehicle Damage Assessment: Desktop and Onsite',
             subtitle: 'Damage Assessment',
             description:
                 "Our qualified assessors evaluate vehicle damage onsite or from photos and documents. Each report includes photos, a line-by-line review of adjustments and a repair cost assessment.",
@@ -156,7 +156,7 @@ export default function ServicesPage() {
             ],
         },
         {
-            title: 'Streamlined Booking & Coordination',
+            title: 'Booking and Coordination',
             subtitle: 'Booking',
             description:
                 "Request an assessment online and we reply within one business day. We keep you informed until the report is delivered.",
@@ -265,7 +265,7 @@ export default function ServicesPage() {
             ],
         },
         {
-            title: 'Total Loss Evaluation',
+            title: 'Total Loss Assessment and Pre-Accident Valuation',
             subtitle: 'Total Loss',
             description:
                 "We assess repair cost against market value and report the pre-accident value. We lodge the written-off vehicle notice when you instruct.",
@@ -288,7 +288,7 @@ export default function ServicesPage() {
             ],
         },
         {
-            title: 'Third-Party Repair Cost Analysis',
+            title: 'Third Party Fair and Reasonable Assessment',
             subtitle: 'Third-Party Repair',
             description:
                 "We review third party repair quotes line by line. Every adjustment carries a recorded reason, so the figure stands up in negotiation.",
@@ -310,8 +310,8 @@ export default function ServicesPage() {
             ],
         },
         {
-            title: 'Multi-Vehicle Specialization',
-            subtitle: 'Specialization',
+            title: 'Heavy Vehicles, Caravans, Motorcycles and Machinery',
+            subtitle: 'Vehicle Types',
             description:
                 "From passenger cars to heavy machinery, we assess the full range of vehicle types.",
             icon: (
@@ -382,7 +382,7 @@ export default function ServicesPage() {
                             </span>
                         </div>
                         <h1 className="text-6xl md:text-7xl font-bold text-white mb-6">
-                            Our{' '}
+                            Motor Assessing{' '}
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-red-700">
                                 Services
                             </span>
