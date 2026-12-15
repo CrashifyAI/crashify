@@ -223,7 +223,7 @@ export default function CrashifyAbout() {
                                     🇦🇺 Proudly serving clients across Australia
                                     with accurate and timely assessments. From
                                     total loss reports and market valuations to
-                                    photo-based estimates reviewed by an
+                                    AI photo-based repair estimates reviewed by an
                                     assessor, we tailor our services to your
                                     needs.
                                 </p>
@@ -400,7 +400,7 @@ export default function CrashifyAbout() {
                                     </p>
                                     <ul className="space-y-2 text-slate-400 ml-6 list-disc">
                                         <li>Drafting damage descriptions</li>
-                                        <li>Preparing photo-based estimates</li>
+                                        <li>Preparing AI photo-based repair estimates</li>
                                     </ul>
                                 </div>
 
@@ -420,7 +420,7 @@ export default function CrashifyAbout() {
                                         <li className="flex items-start gap-2">
                                             <CheckCircle className="w-4 h-4 text-green-400 mt-1 flex-shrink-0" />
                                             <span>
-                                                A qualified assessor reviews and approves every photo-based estimate
+                                                A qualified assessor reviews and approves every AI photo-based repair estimate
                                             </span>
                                         </li>
                                         <li className="flex items-start gap-2">

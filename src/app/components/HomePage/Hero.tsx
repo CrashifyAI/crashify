@@ -196,7 +196,7 @@ export default function CrashifyHero() {
                         <p className="text-white text-base sm:text-lg md:text-xl lg:text-2xl leading-relaxed sm:leading-loose font-light max-w-3xl mx-auto">
                             Crashify transforms the traditional vehicle
                             assessment process. AI software drafts damage
-                            descriptions and prepares photo-based estimates,
+                            descriptions and prepares AI photo-based repair estimates,
                             and a qualified assessor reviews every report.
                             Our streamlined booking
                             system eliminates delays, reduces administrative

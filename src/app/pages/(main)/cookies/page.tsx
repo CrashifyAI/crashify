@@ -317,7 +317,7 @@ export default function CookiesPolicyPage() {
                     <p className="text-gray-600 text-sm">
                         Last updated:{' '}
                         <span className="text-red-600 font-medium">
-                            18/12/2026
+                            12/12/2026
                         </span>
                     </p>
                     <p className="text-gray-600 text-sm mt-2">

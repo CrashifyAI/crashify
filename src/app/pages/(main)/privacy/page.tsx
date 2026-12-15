@@ -29,8 +29,8 @@ export default function PrivacyPolicy() {
                         Privacy Policy
                     </h1>
                     <div className="text-red-100 mt-2 text-sm sm:text-base">
-                        <p>Effective Date: 18/12/2026</p>
-                        <p>Last Updated: 18/12/2026</p>
+                        <p>Effective Date: 12/12/2026</p>
+                        <p>Last Updated: 12/12/2026</p>
                     </div>
                 </div>
             </header>
@@ -132,17 +132,17 @@ export default function PrivacyPolicy() {
                             <h3 className="font-semibold text-red-400 mb-2">{"What the software does"}</h3>
                             <ul className="ml-4 space-y-2">
                                 <li>{"• drafts descriptions of the damage visible in photos;"}</li>
-                                <li>{"• prepares photo-based repair estimates for selected clients, by agreement;"}</li>
+                                <li>{"• prepares AI photo-based repair estimates for selected clients, by agreement;"}</li>
                                 <li>{"• reads request emails and repair quotes to enter claim details into our assessment platform;"}</li>
                                 <li>{"• helps draft wording for documents and correspondence; and"}</li>
                                 <li>{"• answers general questions in the chat assistant on our website."}</li>
                             </ul>
                             <h3 className="font-semibold text-red-400 mb-2">{"What the assessor does"}</h3>
                             <p>{"A qualified Crashify assessor reviews and corrects every damage description, sets every labour time and makes every assessment decision. The assessor reviews every report before release. No decision about a claim is made by software alone."}</p>
-                            <h3 className="font-semibold text-red-400 mb-2">{"Photo-based estimates"}</h3>
-                            <p>{"A photo-based estimate is prepared by AI software from the photos supplied. A qualified assessor reviews and approves each estimate before release, and the review is recorded on the estimate. Each estimate states that AI software assisted in preparing it. A photo-based estimate is an estimate, not an assessment."}</p>
+                            <h3 className="font-semibold text-red-400 mb-2">{"AI photo-based repair estimates"}</h3>
+                            <p>{"An AI photo-based repair estimate is prepared by AI software from the photos supplied. A qualified assessor reviews and approves each estimate before release, and the review is recorded on the estimate. Each estimate states that AI software assisted in preparing it. An AI photo-based repair estimate is an estimate, not an assessment."}</p>
                             <h3 className="font-semibold text-red-400 mb-2">{"Information the software uses"}</h3>
-                            <p>{"The software may use vehicle details, photos, claim descriptions and repair quotes. Before photos are used for a photo-based estimate, we remove names, contact details and policy details. For other uses, we limit what the software receives to what the task needs, and we remove names, addresses and contact details where we reasonably can."}</p>
+                            <p>{"The software may use vehicle details, photos, claim descriptions and repair quotes. Before photos are used for an AI photo-based repair estimate, we remove names, contact details and policy details. For other uses, we limit what the software receives to what the task needs, and we remove names, addresses and contact details where we reasonably can."}</p>
                             <p>{"Our AI provider processes this information outside Australia (see sections 7 and 8)."}</p>
                             <h3 className="font-semibold text-red-400 mb-2">{"Website chat assistant"}</h3>
                             <p>{"The chat assistant on our website is automated. It answers general questions only. Please do not enter claim or personal details in the chat. For a specific claim, contact us using the details in section 15."}</p>
@@ -187,7 +187,7 @@ export default function PrivacyPolicy() {
                             </p>
                             <p className="ml-4">
                                 <span className="font-semibold text-red-400">{"AI software provider:"}</span>{' '}
-                                {"Photo-based estimates, drafting of damage descriptions, claim entry, drafting, and the website chat assistant. Processed in the United States and other countries."}
+                                {"AI photo-based repair estimates, drafting of damage descriptions, claim entry, drafting, and the website chat assistant. Processed in the United States and other countries."}
                             </p>
                             <p className="ml-4">
                                 <span className="font-semibold text-red-400">{"Website hosting:"}</span>{' '}
