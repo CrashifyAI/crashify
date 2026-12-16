@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getArticleSlug } from '@/app/actions/getArticleSlug';
 import type { ArticleContentBlock } from '@/server/types/article';
+import { searchTitleForArticle } from '@/server/content/articles';
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -29,7 +30,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
             `${article.title}. An article from Crashify on motor vehicle damage assessment, repair costs and claims.`;
         const path = `/pages/blog/${encodeURIComponent(article.slug)}`;
         return {
-            title: `${article.title} | Crashify`,
+            title: searchTitleForArticle(article.title),
             description,
             alternates: { canonical: path },
             openGraph: {

@@ -73,6 +73,21 @@ export function teaserForDatabaseArticle(slug: string) {
     return databaseArticleTeasers[slug];
 }
 
+// Search titles must stay within 70 characters. The heading on the page keeps the full title.
+const shortSearchTitles: Record<string, string> = {
+    'The Near-Future Integration of Image Recognition and Automated Quote Generation':
+        'Image Recognition and Automated Quote Generation | Crashify',
+};
+
+export function searchTitleForArticle(title: string) {
+    const withName = `${title} | Crashify`;
+    if (withName.length <= 70) return withName;
+    if (shortSearchTitles[title]) return shortSearchTitles[title];
+    if (title.length <= 70) return title;
+    const beforeColon = title.split(':')[0].trim();
+    return `${beforeColon} | Crashify`;
+}
+
 // Site style uses no em dashes. Database articles are shown with each em dash
 // replaced by a comma. The stored article is not changed.
 export function withoutEmDashes<T>(value: T): T {
